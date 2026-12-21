@@ -14,5 +14,6 @@ SOM models trained on CLIP-encoded Wikipedia embeddings.
 ## Training
 - **Data:** Wikipedia dump (Apr 2024)
 - **Framework:** Mathematica 13.2 + RTX 3080 Ti
-- **Iterations:** Trained for 32, 18 picked
+- **Iterations:** Trained for 32, iteration 17 picked (QE still decreasing, TE still low)
 - **Neighborhood:** exponential decay
+- **Selected kernel:** exported as `240813_i17_I.wxf` (13 Aug 2024)

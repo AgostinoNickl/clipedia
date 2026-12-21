@@ -4372,7 +4372,7 @@ Cell[BoxData[
     "based", " ", "on"}], "*)"}], "\[IndentingNewLine]", 
   RowBox[{
    RowBox[{
-    RowBox[{"chosenIte", "=", "18"}], ";"}], "\[IndentingNewLine]", 
+    RowBox[{"chosenIte", "=", "17"}], ";"}], "\[IndentingNewLine]", 
    RowBox[{
     RowBox[{
      RowBox[{"somKernel", "[", 
