@@ -13,6 +13,6 @@ SOM models trained on CLIP-encoded Wikipedia embeddings.
 
 ## Training
 - **Data:** Wikipedia dump (Apr 2024)
-- **Framework:** Mathematica 13.2 + GTX 3080 Ti
+- **Framework:** Mathematica 13.2 + RTX 3080 Ti
 - **Iterations:** Trained for 32, 18 picked
 - **Neighborhood:** exponential decay
